@@ -163,4 +163,4 @@ Shows revenue and units sold by product and category, so high-revenue products c
 
 ## Conclusion
 
-This project demonstrates practical skills in SQL, PostgreSQL, data analysis, data visualisation, Power BI dashboard development, and business insight generation. The analysis shows that revenue depends heavily on a few high-value electronics products, a small group of customers and the southern cities. Reducing that dependence, lifting repeat orders, and building revenue from the high-volume but low-value product lines are the clearest next steps for the business.
+This project demonstrates practical skills in SQL, PostgreSQL, data analysis, data visualisation, Power BI dashboard development, and business insight generation. The analysis shows that revenue depends heavily on a few high-value electronics products, a small group of customers and the southern cities. Reducing that dependence, lifting repeat orders, and building revenue from the high-volume but low-value product lines are the clearest next steps for the business."# retail_sales_analytics" 
